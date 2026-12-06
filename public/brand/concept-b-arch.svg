@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" fill="none" role="img" aria-label="ILMJOY Concept B — Knowledge Arch">
+  <rect width="40" height="40" rx="11" fill="#164E3B"/>
+  <path d="M10 30V17C10 11.4 15.2 8.2 20 7C24.8 8.2 30 11.4 30 17V30" stroke="#FFFFFF" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M14 29V18.5C14 14.9 17 12.6 20 11.7C23 12.6 26 14.9 26 18.5V29" stroke="#E8F3ED" stroke-width="1.6" stroke-linecap="round"/>
+  <path d="M12.5 25.5C15 24.4 17.6 24.4 20 26C22.4 24.4 25 24.4 27.5 25.5" stroke="#D4A65A" stroke-width="2" stroke-linecap="round"/>
+  <circle cx="20" cy="17.5" r="2" fill="#D4A65A"/>
+</svg>
